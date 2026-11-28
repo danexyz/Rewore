@@ -1,0 +1,14 @@
+
+{
+    
+  "name": "rewore",
+  "version": "1.0.0",
+  "description": "Rewore Online Thrift Shop",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
