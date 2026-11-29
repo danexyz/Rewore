@@ -16,3 +16,5 @@ Developer
 3. Run npm install in the project folder.
 4. Start the app with npm start.
 5. Open http://localhost:3000 in your browser.
+
+If PowerShell blocks npm, use npm.cmd instead of npm.
