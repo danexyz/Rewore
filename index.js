@@ -8,9 +8,8 @@ app.use(express.json());
 const PORT = process.env.PORT || 3000;
 
 app.get("/", (req, res) => {
-    res.send("Welcome to Rewore - Online Thrift Shop!");
+    res.send("<h1>Rewore</h1><p>Welcome to Rewore - Online Thrift Shop!</p>");
 });
-
 app.get("/api/products", (req, res) => {
     res.json([
         {
